@@ -838,10 +838,8 @@ export default function App() {
                 referrerPolicy="no-referrer"
                 className="w-11 h-11 object-contain shrink-0"
               />
-              <span className="text-xl font-bold leading-tight text-white whitespace-nowrap">
-                Karar
-                <br />
-                Matab <span className="text-[#E5C143]">Web</span>
+              <span className="text-lg font-bold leading-none text-white whitespace-nowrap">
+                karar,matab,web
               </span>
             </div>
 
